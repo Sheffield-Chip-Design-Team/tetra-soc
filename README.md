@@ -50,3 +50,7 @@ please [Read the documentation for project](docs/info.md)
 Acknowledgements
 Aeolus CPU Core designed by James Ashie Kotey and K Arjunan
 Super-Simple-SPI-CPU James Ashie Kotey, Bowen Shi and Mohammad Eissa.
+
+---
+
+Part of **[SHaRC](https://sheffield-chip-design-team.github.io/SHaRC/)**, the University of Sheffield's student-led chip design group.
